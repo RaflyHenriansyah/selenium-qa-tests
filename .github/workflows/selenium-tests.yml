@@ -30,7 +30,7 @@ jobs:
 
       - name: Upload Allure Report
         if: always()  # upload meski test gagal
-        uses: actions/upload-artifact@v3
+        uses: actions/upload-artifact@v4
         with:
           name: allure-report
           path: reports/allure-results
